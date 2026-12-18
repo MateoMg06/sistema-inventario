@@ -4,7 +4,8 @@ Aplicación sencilla para gestionar productos (crear, listar, buscar, editar y e
 
 - **Backend:** Node.js + Express + TypeScript
 - **Base de datos:** PostgreSQL
-- **Frontend:** React + TypeScript (Vite)
+- **Frontend:** React + TypeScript (Vite) + Tailwind CSS
+- **Contenedores:** Docker y Docker Compose
 
 ## Requisitos
 Node.js 18+, PostgreSQL 14+ y Git.
